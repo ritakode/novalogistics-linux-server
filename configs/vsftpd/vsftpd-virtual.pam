@@ -1,0 +1,4 @@
+# /etc/pam.d/vsftpd-virtual
+# Vérifie le mot de passe (auth) et le compte (account) dans la base Berkeley DB
+auth    required pam_userdb.so db=/etc/vsftpd/virtual_users
+account required pam_userdb.so db=/etc/vsftpd/virtual_users
