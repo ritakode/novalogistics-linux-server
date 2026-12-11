@@ -1,0 +1,12 @@
+# /etc/network/interfaces — SRV-WEB (VLAN 50 Serveurs)
+source /etc/network/interfaces.d/*
+
+auto lo
+iface lo inet loopback
+
+auto ens33
+iface ens33 inet static
+    address 192.168.50.10/24
+    gateway 192.168.50.254
+    dns-nameservers 192.168.50.1 192.168.50.2
+    dns-search novalogistics.local
